@@ -380,33 +380,15 @@ social_image: https://www.tomoclub.org/assets/og-image.jpg
                 </div>
 
                 <!-- ADVISORY TEAM -->
+                <style>
+                    /* Two-column layout only: centre the last advisor at the same width as the others (grid gap is 5rem) */
+                    @media (min-width: 993px) {
+                        .advisor-centered { grid-column: 1 / -1; justify-self: center; width: calc((100% - 5rem) / 2); }
+                    }
+                </style>
                 <div>
                     <h3 style="margin-bottom: 3rem; color: var(--navy); border-left: 4px solid var(--crimson); padding-left: 1.5rem; font-size: 1.75rem;">Advisory Team</h3>
                     <div class="grid-2" style="max-width: 900px; margin: 0 auto;">
-                        <!-- Al Lewis -->
-                        <div class="team-container">
-                            <div class="team-card">
-                                <div class="team-card-front">
-                                    <img loading="lazy" src="/assets/team/Al_Lewis.jpg?v=3" alt="Dr. Al Lewis">
-                                    <div class="team-card-overlay">
-                                        <h3>Dr. Al Lewis</h3>
-                                        <p>Strategic Advisor</p>
-                                    </div>
-                                </div>
-                                <div class="team-card-back">
-                                    <h3>Dr. Al Lewis</h3>
-                                    <p class="role">Strategic Advisor</p>
-                                    <p class="bio">Servant leader. Student-first superintendent. Innovation through people.</p>
-                                    <div class="detail-item"><strong>Nickname</strong> The Coach</div>
-                                    <div class="detail-item"><strong>Superpower</strong> Turning Schools Around</div>
-                                    <div class="detail-item"><strong>Interests</strong> Youth ice hockey, history, stargazing</div>
-                                    <div class="team-social-links">
-                                        <a href="https://www.linkedin.com/in/al-lewis-supt/" target="_blank"><i data-lucide="linkedin"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
                         <!-- Melvin -->
                         <div class="team-container">
                             <div class="team-card">
@@ -458,7 +440,7 @@ social_image: https://www.tomoclub.org/assets/og-image.jpg
                         </div>
 
                         <!-- Sunny -->
-                        <div class="team-container">
+                        <div class="team-container advisor-centered">
                             <div class="team-card">
                                 <div class="team-card-front">
                                     <img loading="lazy" src="/assets/team/Sunny.jpeg" alt="Dr. Sunny Yadav">

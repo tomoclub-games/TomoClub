@@ -181,8 +181,9 @@ a.h-cred-item:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(
 /* 9. Team */
 .h-team { background: var(--section-grad-teal-to-slate); }
 .h-team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-.h-people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
-.h-person { text-align: center; }
+.h-people { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.25rem; }
+.h-person { grid-column: span 2; text-align: center; }
+.h-person:nth-child(4) { grid-column: 2 / span 2; } /* five people: centre the second row */
 .h-person img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 22px; margin-bottom: .7rem; background: #E2E8F0; }
 .h-person strong { display: block; color: var(--navy); font-size: 1rem; }
 .h-person span { font-size: .85rem; color: var(--text-muted); }
@@ -251,7 +252,7 @@ a.h-cred-item:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(
   .h-hero { padding-top: 8rem; }
   .h-hero-art { display: none; }
   .h-offer-grid, .h-result-grid, .h-voice-grid, .h-cred-grid, .h-res-grid, .h-convo-grid, .h-built-list, .h-form .row { grid-template-columns: 1fr; }
-  .h-people { grid-template-columns: repeat(3, 1fr); gap: .75rem; }
+  .h-people { grid-template-columns: repeat(6, 1fr); gap: .75rem; }
   .h-bubble.us { margin-left: 1rem; }
   .h-offer-feature { padding: 2rem; }
 }
