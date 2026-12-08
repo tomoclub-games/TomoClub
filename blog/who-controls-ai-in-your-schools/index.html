@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who Controls AI in Your Schools: Your District or Your Technology Provider? | TomoClub Blog</title>
+    <link rel="canonical" href="https://www.tomoclub.org/blog/who-controls-ai-in-your-schools">
+    <meta property="og:url" content="https://www.tomoclub.org/blog/who-controls-ai-in-your-schools">
+    <meta name="description" content="Google's latest AI decision is raising a question that every school superintendent should be asking before 2027.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/styles.css?v=21">
+
+    <style>
+        :root {
+            --article-max-width: 850px;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .article-hero {
+            padding: 160px 0 80px;
+            background: var(--hero-glow-teal);
+            text-align: center;
+        }
+
+        .article-meta {
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+
+        .article-category {
+            background: rgba(42, 180, 184, 0.1);
+            color: var(--teal);
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .article-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: 3rem;
+            line-height: 1.1;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+            color: var(--navy);
+        }
+
+        .article-content {
+            max-width: var(--article-max-width);
+            margin: 5rem auto;
+            padding: 0 1.5rem;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+
+        .article-content h2 {
+            font-size: 2.25rem;
+            margin: 4rem 0 1.5rem;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .article-content h3 {
+            font-size: 1.6rem;
+            margin: 3rem 0 1.25rem;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .article-content p {
+            margin-bottom: 1.75rem;
+        }
+
+        .article-content a {
+            color: var(--teal);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            font-weight: 600;
+        }
+
+        .article-content a:hover {
+            color: var(--navy);
+        }
+
+        .article-content ul, .article-content ol {
+            margin-bottom: 2.5rem;
+            padding-left: 1.5rem;
+        }
+
+        .article-content li {
+            margin-bottom: 1rem;
+        }
+
+        .back-nav {
+            max-width: var(--article-max-width);
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .reflect-box {
+            background: rgba(42, 180, 184, 0.08);
+            border-left: 4px solid var(--teal);
+            padding: 1.5rem 2rem;
+            border-radius: 12px;
+            margin: 2.5rem 0;
+            font-style: italic;
+            color: var(--navy);
+        }
+
+        /* Navigation Style matching Main Site */
+        nav {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 3rem);
+            max-width: 1200px;
+            z-index: 1000;
+            padding: 0.75rem 1.5rem;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.75rem;
+            text-decoration: none;
+            letter-spacing: -0.04em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-item a {
+            color: #94A3B8;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .nav-item a:hover {
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .article-title {
+                font-size: 2.5rem;
+            }
+            nav {
+                width: calc(100% - 1rem);
+                padding: 0.5rem 1rem;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Who Controls AI in Your Schools: Your District or Your Technology Provider? | TomoClub Blog">
+    <meta property="og:description" content="Google's latest AI decision is raising a question that every school superintendent should be asking before 2027.">
+    <meta property="og:image" content="https://www.tomoclub.org/blog/who-controls-ai-in-your-schools/hero.jpg">
+    <meta property="og:site_name" content="TomoClub">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Who Controls AI in Your Schools: Your District or Your Technology Provider? | TomoClub Blog">
+    <meta name="twitter:description" content="Google's latest AI decision is raising a question that every school superintendent should be asking before 2027.">
+    <meta name="twitter:image" content="https://www.tomoclub.org/blog/who-controls-ai-in-your-schools/hero.jpg">
+    <script defer src="/assets/js/analytics.js"></script>
+    <script defer src="/assets/js/calendly.js"></script>
+</head>
+<body>
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark-theme')}catch(e){}</script>
+    <nav>
+        <div class="container nav-container">
+            <a href="../../" class="logo">
+            <img src="../../assets/logo.webp" alt="TomoClub" width="130" height="20">
+        </a>
+        <div class="nav-links">
+            <div class="nav-item"><a href="/blog">Blog</a></div>
+            <div class="nav-item"><a href="https://calendly.com/avinashtomo/tomoclub-call" data-book-call data-event-label="page_nav" class="btn btn-primary" style="padding: 0.6rem 1.2rem; border-radius: 999px; font-size: 0.85rem;">Book a 20-minute call</a></div>
+        </div>
+        </div>
+    </nav>
+
+    <article>
+        <div class="back-nav" style="margin-top: 140px; margin-bottom: 2rem;">
+            <a href="/blog" class="btn btn-secondary" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--teal); font-weight: 600; border: none; background: transparent; box-shadow: none; padding: 0;">
+                <i data-lucide="arrow-left" style="width: 20px; height: 20px;"></i> Back to Blog
+            </a>
+        </div>
+
+        <header class="article-hero">
+            <div class="container">
+                <div class="article-meta">
+                    <span class="article-category">Leadership</span>
+
+                </div>
+                <h1 class="article-title">Who Controls AI in Your Schools: Your District or Your Technology Provider?</h1>
+            </div>
+        </header>
+
+        <div class="article-content">
+<p><em>Google's latest AI decision is raising a question that every school superintendent should be asking before 2027.</em></p>
+
+<p>Imagine spending months developing an artificial intelligence policy for your school district. You have consulted teachers, listened to parents, worked with your technology department, and discussed the potential risks and benefits with your school board. After careful consideration, your district decides to limit certain AI tools until there is a better understanding of their impact on student learning.</p>
+
+<p>Then, one morning, you discover that the technology provider your schools have relied on for years is changing the rules. The very tools you have decided to restrict are becoming part of the everyday technology your students use.</p>
+
+<p>What happens to all that work? And more importantly, who is really making the decision about how your students experience technology?</p>
+
+<p>For several school districts across the United States, this is no longer a hypothetical situation.</p>
+
+<h2>The Google Decision That Has School Leaders Talking</h2>
+
+<p>On November 3, 2026, Google announced significant changes to how its products will be managed in K&ndash;12 schools. Under the announced approach, Google Search and AI products such as Gemini, NotebookLM, and Gemini in Classroom will be disabled by default for K&ndash;12 student accounts until school administrators choose to enable them.</p>
+
+<p>At first, this might sound like a positive development for districts looking for greater control over classroom technology. However, there is an important complication. According to reporting by EdSurge, districts that want to retain access to Google Search will not have a Google-provided option to remove its integrated generative AI features while keeping traditional Search available.</p>
+
+<p>This distinction matters. Turning off a standalone AI chatbot is different from removing AI-generated answers that appear within a search engine students already use for everyday schoolwork.</p>
+
+<p>For districts that have invested years in Chromebooks, Google Workspace, staff training, and digital learning systems, moving away from Google Search is not necessarily a simple decision. It could involve changes to classroom routines, technology settings, student habits, and the way teachers deliver instruction.</p>
+
+<p>What appears to be a product update from a technology company's perspective has become a much larger leadership decision for schools. As Chalkbeat reported on December 8, Google's AI Overview has sparked a fierce debate in schools.</p>
+
+<h2>America's School Districts Are Not All Responding the Same Way</h2>
+
+<p>Over the past several weeks, school districts across the country have begun exploring different ways to respond. Some are restricting AI features, others are working directly with Google, and some are considering alternative search engines.</p>
+
+<p><strong>Chicago Public Schools:</strong> In its November 13 communication to families, the district explained that unapproved generative AI applications remain restricted for students. At the same time, it is working to preserve access to Google Search without compromising its position on AI. If an agreement cannot be reached, the district says it will explore other search options.</p>
+
+<p><strong>Seattle Public Schools:</strong> Under Superintendent Ben Shuldiner, the district has announced restrictions on Gemini and AI-generated search summaries for students. These measures are part of a broader effort to reconsider how technology and screen time are managed in schools.</p>
+
+<p><strong>San Francisco Unified School District:</strong> In an official announcement dated December 2, the district confirmed that it had updated web filtering across district-issued Chromebooks to restrict Google's AI Mode and AI Overviews for students.</p>
+
+<p><strong>San Bernardino County:</strong> According to K&ndash;12 Dive's December 1 reporting, technology leaders supporting 33 school districts and approximately 320,000 students are considering options that include alternative search engines such as Bing and DuckDuckGo.</p>
+
+<p>What is particularly interesting about these responses is that they are not necessarily attempts to reject artificial intelligence altogether. Many education leaders recognize its potential and are already exploring ways to introduce it responsibly.</p>
+
+<p>What they are asking for is something much more fundamental: the ability to decide what is appropriate for their students, on their own terms.</p>
+
+<h2>When Getting the Right Answer Isn't the Point of Education</h2>
+
+<p>Consider a seventh-grade student working on a research assignment about the American Revolution.</p>
+
+<p>Traditionally, that student might search for information, open several websites, compare different explanations, identify reliable sources, take notes, and gradually develop an understanding of the topic. It takes time, and the process can sometimes be frustrating.</p>
+
+<p>But that process is also where much of the learning happens.</p>
+
+<p>Now imagine that the same student receives a detailed, AI-generated explanation at the top of the search results. Within seconds, much of the information needed to complete the assignment is already available. The student may finish faster, but has that student developed the same research, reasoning, and critical thinking skills?</p>
+
+<p>This is one of the concerns driving the current debate.</p>
+
+<p>An assessment published by Common Sense Media found that Google's AI Search completed all 180 homework assignments its testers asked it to do. While this was a controlled assessment rather than a study of everyday classroom outcomes, it raises an important question about how easily AI can move from supporting learning to completing the learning task itself.</p>
+
+<p>Google recognizes this concern and is developing Guided Learning features designed to walk students through problems rather than immediately provide answers. Its November announcement outlined plans to test these capabilities in Search with selected US schools, alongside the introduction of Guided Learning in Google Classroom.</p>
+
+<p>These developments deserve attention. AI that encourages a student to think through a difficult problem could be genuinely valuable. AI that completes the problem before a student has attempted it presents a very different educational experience.</p>
+
+<p>The challenge for schools is determining where that distinction lies and ensuring that teachers have enough control to maintain it.</p>
+
+<h2>Parents Are Asking Questions, Too</h2>
+
+<p>The discussion is now extending beyond technology departments and school board meetings.</p>
+
+<p>On December 1, 2026, parents from eight states filed a proposed class-action lawsuit against Google in federal court in Texas. As reported by Reuters and the Associated Press, the lawsuit seeks restrictions on Gemini's integration into school technology rather than financial compensation.</p>
+
+<p>Around the same time, nearly 40 members of Congress called on the Department of Justice and the Federal Trade Commission to investigate concerns surrounding Google's approach to AI in schools.</p>
+
+<p>These allegations and concerns should not be confused with proven legal violations. Google has said it will review the claims and maintains that its education products are developed to support classroom learning while providing schools with technology management controls.</p>
+
+<p>Regardless of the eventual legal outcome, the situation highlights a growing concern for families. Parents want to understand which technologies their children are using, what those technologies are capable of, and whether schools have meaningful control over their use.</p>
+
+<p>For superintendents, that makes AI governance a matter of community trust just as much as a matter of technology.</p>
+
+<h2>Four Options District Leaders Can Explore</h2>
+
+<p>There is unlikely to be a single approach that works for every school district. A small rural district with a limited technology budget may face very different circumstances from a large urban school system with an extensive technology department.</p>
+
+<p>However, the current Google controversy presents four broad options worth discussing at the district leadership level.</p>
+
+<p><strong>1. Continue using Google Search with its AI features.</strong> Districts comfortable with this approach can focus on age-appropriate guidance, responsible AI use, teacher preparation, and helping students evaluate AI-generated information. This preserves familiar technology but may require changes to classroom expectations and supervision.</p>
+
+<p><strong>2. Use additional filtering tools to restrict AI features.</strong> Districts can explore browser extensions or web-filtering services that suppress certain AI-generated results. These approaches may help maintain existing policies, although their effectiveness needs to be monitored as technology providers update their products.</p>
+
+<p><strong>3. Explore alternative search engines.</strong> Districts can assess whether other search providers offer better alignment with their educational goals and technology policies. Before making a transition, leaders should evaluate student safety controls, accessibility, search quality, compatibility, and staff training requirements.</p>
+
+<p><strong>4. Disable Google Search for student accounts.</strong> Districts may choose to restrict the service and provide other approved research resources. This offers a different level of control but requires careful planning to ensure students and teachers continue to have access to the information they need.</p>
+
+<p>The best choice is not necessarily the one that introduces the most advanced technology or the one that places the greatest number of restrictions on it. It is the one that makes sense for your students, your educators, and your community.</p>
+
+<h2>The Bigger Conversation: Who Shapes Your District's Technology Policy?</h2>
+
+<p>Although Google is at the center of this particular discussion, the underlying issue extends across the education technology industry.</p>
+
+<p>School districts regularly invest in digital platforms because those platforms address a specific need. Over time, teachers build lessons around them, administrators incorporate them into their workflows, and students become familiar with how they operate. Eventually, replacing a platform becomes considerably more complicated than purchasing it was in the first place.</p>
+
+<p>This is why technology procurement can no longer be treated solely as a purchasing decision. It is also a decision about how much control a district will retain over its educational environment in the years ahead. School leaders should be able to ask not only what a product can do today, but also what happens when it changes tomorrow.</p>
+
+<h2>Five Questions Worth Bringing to Your Next Leadership Meeting</h2>
+
+<p>As school districts prepare for 2027, this may be a good opportunity to bring curriculum leaders, technology directors, principals, and district administrators together for a more focused conversation.</p>
+
+<p>Rather than beginning with another broad discussion about the advantages and disadvantages of artificial intelligence, consider starting with these five practical questions.</p>
+
+<p><strong>1. Do we know where AI already exists in our district?</strong><br>
+A district might have restrictions on ChatGPT or Gemini while AI features are already available inside search engines, learning platforms, writing tools, or other educational software. Understanding what students can actually access is an important first step toward developing an effective policy.</p>
+
+<p><strong>2. Are our expectations appropriate for different age groups?</strong><br>
+The way a second-grade student interacts with AI should not necessarily be the same as the way a high school senior uses it. Consider whether your district's technology policies reflect differences in maturity, learning objectives, and students' ability to evaluate information independently.</p>
+
+<p><strong>3. Can our technology providers override our decisions?</strong><br>
+Review your vendor agreements and available administrative controls. Ask providers how new AI features are introduced, whether districts receive advance notice, and whether unwanted features can be disabled without losing access to essential services.</p>
+
+<p><strong>4. Are we preparing teachers for what is actually happening in classrooms?</strong><br>
+Teachers need more than a document explaining which AI tools are permitted. They need practical guidance on designing assignments, recognizing inappropriate AI use, teaching students to verify information, and determining when AI adds genuine educational value.</p>
+
+<p><strong>5. Can we clearly explain our approach to families?</strong><br>
+Parents should be able to understand which AI tools are available to their children, why the district has approved or restricted them, and how student information is protected. Clear communication can help prevent confusion and strengthen trust when technology changes.</p>
+
+<p>These conversations do not require school leaders to have every answer immediately. They do, however, help ensure that important decisions are being made intentionally rather than as an automatic response to a software update.</p>
+
+<h2>Preparing Students for the Future Without Losing Control of the Present</h2>
+
+<p>Artificial intelligence will almost certainly play a significant role in the world today's students inherit. Schools have an important responsibility to help young people understand it, question it, and eventually use it with confidence.</p>
+
+<p>But preparing students for an AI-driven future does not mean introducing every new AI feature as soon as it becomes available.</p>
+
+<p>There is room for innovation alongside caution. A district can invest in AI professional development for teachers while maintaining restrictions on certain student-facing tools. It can teach AI literacy while continuing to value independent research, original writing, and critical thinking.</p>
+
+<div class="reflect-box" style="font-style: normal;">
+<p style="margin: 0;">Every district is different, and one product update shouldn't decide your AI policy. At TomoClub, we build custom AI solutions with school districts, shaped around your students, your teachers, and your policies. You stay in control of what AI does in your schools.</p>
+</div>
+
+<h2>A Question for Every Superintendent</h2>
+
+<p>The Google Search controversy will continue to develop. Product settings may change, legal challenges may influence future decisions, and districts may discover new ways to manage AI in their schools.</p>
+
+<p>But the larger question will remain relevant long after this particular controversy is resolved.</p>
+
+<p>When your district adopts a new technology, are you simply choosing a product, or are you also giving someone else the ability to shape how your students learn?</p>
+
+<p>As we move into 2027, that distinction deserves a place in every district's technology strategy.</p>
+
+<p>Want to see what a custom solution could look like for your district? <a href="https://calendly.com/avinashtomo/tomoclub-call" data-book-call data-event-label="blog_post">Book a conversation with us.</a></p>
+        </div>
+
+        <div class="back-nav">
+            <a href="/blog" class="btn btn-secondary" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--teal); font-weight: 600; border: none; background: transparent; box-shadow: none; padding: 0;">
+                <i data-lucide="arrow-left" style="width: 20px; height: 20px;"></i> Back to Blog
+            </a>
+        </div>
+    </article>
+
+    <footer style="background: var(--surface); padding: 6rem 0; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2rem;">
+                <a href="../../" class="logo footer-logo" style="margin-bottom: 0;">
+                    <img src="../../assets/logo.webp" alt="TomoClub" width="156" height="24">
+                </a>
+                <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Educators, psychologists, game designers and engineers building AI literacy, future-ready skills, teacher training and custom tools with K-12 schools and districts.</p>
+                <div style="display: flex; gap: 2rem; margin-top: 1rem;">
+                    <a href="/blog" style="color: var(--text-muted); font-weight: 600;">Blog</a>
+                    <a href="/professional-development" style="color: var(--text-muted); font-weight: 600;">Professional Development</a>
+                    <a href="/future-ready" style="color: var(--text-muted); font-weight: 600;">AI Literacy</a>
+                </div>
+                <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 2rem;">&copy; 2026 TomoClub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Theme Management
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-theme');
+        }
+    </script>
+</body>
+</html>
