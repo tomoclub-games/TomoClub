@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seon Kim, Head of School, Concord Preparatory School, Costa Mesa, California">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="How Seon Kim Is Building Concord Preparatory School Around the Ways Students Learn | TomoClub Education Hall">
+    <meta property="og:description" content="Seon Kim, Head of School, Concord Preparatory School, Costa Mesa, California">
+    <meta property="og:image" content="https://www.tomoclub.org/articles/images/seon-kim-leadership-cover.jpg">
+    <meta property="og:url" content="https://www.tomoclub.org/articles/seon-kim-leadership">
+    <meta property="og:type" content="article">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How Seon Kim Is Building Concord Preparatory School Around the Ways Students Learn | TomoClub Education Hall">
+    <meta name="twitter:description" content="Seon Kim, Head of School, Concord Preparatory School, Costa Mesa, California">
+    <meta name="twitter:image" content="https://www.tomoclub.org/articles/images/seon-kim-leadership-cover.jpg">
+
+    <title>How Seon Kim Is Building Concord Preparatory School Around the Ways Students Learn | TomoClub Education Hall</title>
+    <link rel="canonical" href="https://www.tomoclub.org/articles/seon-kim-leadership">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/styles.css?v=21">
+    <style>
+        body {
+            background: var(--bg-main);
+            color: var(--text-main);
+        }
+
+        .article-hero {
+            padding: 160px 0 80px;
+            background: var(--hero-glow-teal);
+            text-align: center;
+        }
+
+        .article-meta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .article-category {
+            background: rgba(42, 180, 184, 0.1);
+            color: var(--teal);
+            padding: 0.4rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .article-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            font-weight: 800;
+        }
+
+        .article-cover-portrait {
+            position: relative;
+            width: 100%;
+            max-width: 1100px;
+            aspect-ratio: 16/9;
+            border-radius: 32px;
+            box-shadow: var(--shadow-xl);
+            margin: 0 auto;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .article-cover-portrait .acp-bg {
+            position: absolute;
+            inset: -40px;
+            width: calc(100% + 80px);
+            height: calc(100% + 80px);
+            object-fit: cover;
+            filter: blur(24px) brightness(0.8);
+        }
+
+        .article-cover-portrait .acp-fg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .article-cover {
+            width: 100%;
+            max-width: 1100px;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+            border-radius: 32px;
+            box-shadow: var(--shadow-xl);
+            margin: 0 auto;
+            display: block;
+            border: 1px solid var(--border-color);
+        }
+
+        .article-content {
+            max-width: 800px;
+            margin: 5rem auto;
+            padding: 0 1.5rem;
+            line-height: 1.8;
+            font-size: 1.15rem;
+            color: var(--text-main);
+        }
+
+        .article-content h3 {
+            font-size: 2rem;
+            margin: 3rem 0 1.5rem;
+            color: var(--text-main);
+            font-weight: 700;
+        }
+
+        .article-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content a {
+            color: var(--teal);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            font-weight: 600;
+        }
+
+        .article-content a:hover {
+            color: var(--navy);
+        }
+
+        .article-content ul {
+            margin-bottom: 2rem;
+            padding-left: 1.5rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.75rem;
+        }
+
+        .back-nav {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--teal);
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            transform: translateX(-5px);
+        }
+
+        nav {
+            position: fixed;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 3rem);
+            max-width: 1200px;
+            z-index: 1000;
+            padding: 0.75rem 1.5rem;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(20px);
+            border-radius: 999px;
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-item a {
+            color: #94A3B8;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .nav-item a:hover {
+            color: #fff;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.5rem;
+            text-decoration: none;
+        }
+
+        body.dark-theme {
+            --bg-main: #020617;
+            --text-main: #f1f5f9;
+            --border-color: rgba(255,255,255,0.1);
+        }
+    </style>
+    <script defer src="/assets/js/analytics.js"></script>
+    <script defer src="/assets/js/calendly.js"></script>
+</head>
+<body>
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark-theme')}catch(e){}</script>
+    <nav>
+        <a href="/" class="logo">
+            <img src="../../assets/logo.webp" alt="TomoClub" width="130" height="20">
+        </a>
+        <div class="nav-links">
+            <div class="nav-item"><a href="/education-hall">Education Hall</a></div>
+            <div class="nav-item"><a href="https://calendly.com/avinashtomo/tomoclub-call" data-book-call data-event-label="page_nav" class="btn btn-primary" style="padding: 0.6rem 1.2rem; border-radius: 999px; font-size: 0.85rem;">Book a 20-minute call</a></div>
+        </div>
+    </nav>
+
+    <article>
+        <div class="back-nav" style="margin-top: 140px; margin-bottom: -120px;">
+            <a href="/education-hall" class="btn btn-secondary" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; font-weight: 700; border-radius: 12px; text-decoration: none;">
+                <i data-lucide="arrow-left"></i> View More
+            </a>
+        </div>
+        <header class="article-hero">
+            <div class="container">
+                <div class="article-meta">
+                    <span class="article-category">School Leadership</span>
+                    <span class="article-date">December 11, 2026</span>
+                </div>
+                <h1 class="article-title">How Seon Kim Is Building Concord Preparatory School Around the Ways Students Learn</h1>
+                <div class="article-cover-portrait">
+                    <img src="../../articles/images/seon-kim-leadership-cover.jpg" alt="" aria-hidden="true" class="acp-bg">
+                    <img src="../../articles/images/seon-kim-leadership-cover.jpg" alt="Seon Kim" class="acp-fg">
+                </div>
+            </div>
+        </header>
+
+        <div class="article-content">
+            <p><em>Education Hall Leadership Spotlight | Seon Kim, Head of School, Concord Preparatory School, Costa Mesa, California</em></p> <p>Seon Kim was working as an elementary school teacher’s aide when a student who had been struggling looked up at her and said, “I get it!”</p> <p>Kim had applied for the job while trying to figure out what she wanted to do. What settled the question for her was the look in his eyes. He understood something that had been giving him trouble, and in that instant, Kim could see how it felt for him to know he could do it. She wanted to spend her working life helping students find that feeling.</p> <p>Today, as Head of School at Concord Preparatory School, Kim still thinks like the aide sitting beside that child. When a student is struggling, she wants to know what the teacher has tried, what else might work, and what the student is carrying into the classroom that day.</p> <h3>Finding a Way In</h3> <p>Kim spent much of her teaching career working with students with ADHD, dyslexia, autism, and other learning differences. Her approach developed over years of trying something, watching how a student responded, and trying again. “As educators, our job is to figure out the road map on how the students learn.”</p> <p>Sometimes the most important thing to understand had little to do with the lesson. Kim taught children who ate their only meals of the day at school. She also saw how lonely it could be for a student learning English to hear conversations all around them and have no way to join in. Those experiences taught her to be flexible, including when she was the person who had made the plan.</p> <h3>When the Learners Were Her Colleagues</h3> <p>Over more than a decade at Fusion Academy, Kim moved from teaching to serving as a department head, assistant director, and campus director. Early on, she wanted colleagues to do things her way. It seemed efficient to her, and she assumed it would feel that way to them, too.</p> <p>She eventually recognized a blind spot. In the classroom, she would readily change her approach for a student. With adults, she had been expecting everyone to learn and work the same way. Supporting her team meant extending the same patience and curiosity to the people doing the teaching.</p> <h3>Building a School and Leaving Room for a Life</h3> <p>When the opportunity to help build Concord Prep came along, Kim wondered whether she was ready. “I’m a teacher at the core and being in the classroom was, and still is, where I am the happiest.” In 2025, she took the role of Head of School and helped shape the academic program, school policies, and founding team.</p> <p>Many Concord students are learning English and aiming for highly selective universities. Some came from schools where the day ran from seven in the morning until nine at night. Kim wanted them to have time to find a hobby, look after their health, or spend an afternoon with friends. Those hours mattered to her as much as the ones students spent studying.</p> <p>She is candid about how much the school is still figuring out. The team changed the program it had planned the previous year as it learned from students and their feedback. The school culture the founders imagined is still developing. One part of the design that helps is the 1:6 faculty-to-student ratio. With only a handful of students in a classroom, teachers can get to know each one and compare notes with colleagues about how that student is doing.</p> <h3>What Kim Says When a Student Comes to Her Office</h3> <p>“The goal is to just be 3% better tomorrow.” Kim says this to the people who come into her office. For a student afraid of making a mistake, it gives tomorrow a manageable size. There is room to try something, get it wrong, and come back to it.</p> <p>Kim leaves room in those conversations, too. “Sometimes it’s just getting them the space to talk or be silent that builds them up.”</p> <p>Conversations with families can ask something different of her. Among the hardest is telling a family that the school may be the wrong fit. Kim wants to welcome the students who come through the door, and she also has to consider what her staff can offer and what a particular student needs. She believes a family deserves an honest answer, even when it is a difficult one to give.</p> <h3>Keeping Doors Open</h3> <p>Advanced coursework, early college pathways, robotics, and business give Concord students ways to explore what they might want to do. Kim is comfortable with a teenager trying something and still being unsure. She wants students to keep their options open long enough to discover an interest they couldn’t have predicted.</p> <p>That curiosity extends to how teachers might use AI. Kim imagines an English class in which students ask AI to draft an essay, then edit it to achieve a particular tone. In math, she suggests giving students an AI-generated solution and asking them to solve the same problem another way. In each case, the interesting part of the lesson is what the student decides to do with the answer.</p> <p>When the subject turns to innovations she might take credit for, Kim describes decisions she and her colleagues made together. Two questions guided them. “How will this make the lives of our teachers easier?” and “How will this benefit the students?”</p> <h3>The Student Who Fell in Love with Math</h3> <p>One former student was taking algebra for the third year. High school had been difficult for him, and math in particular had never clicked. Kim remembers telling his parents that she thought he would find his stride in college.</p> <p>It took a couple of years at community college. Then, to everyone’s surprise, he fell in love with math. He transferred to UCLA for his undergraduate studies and later earned a master’s degree. The student who once looked up at Kim and said “I get it!” had found his moment while she was sitting beside him. This student found his years later.</p> <p>Kim is willing to give the school she leads time to grow into its own identity, too. Her advice to an educator taking on unfamiliar work is characteristically generous about what might happen on the first try. “Fail gloriously and then move forward.”</p> <h3>Why TomoClub Shares This Story</h3> <p>At TomoClub, we share Education Hall stories so that educators can learn from the decisions other school leaders have had to make. One of the most useful admissions in Kim’s story is how easily a teacher who understood learning differences could forget that same lesson when she began leading adults.</p> <p>It is a question worth carrying into the next classroom or staff meeting. When someone is struggling with the way we have explained something, what else could we try? Kim has spent a career taking that question seriously, from her first job as a teacher’s aide to the school she is helping build today.</p>
+        </div>
+
+        <div class="back-nav">
+            <a href="/education-hall" class="btn btn-secondary" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; font-weight: 700; border-radius: 12px; text-decoration: none;">
+                <i data-lucide="arrow-left"></i> View More
+            </a>
+        </div>
+    </article>
+
+    <!-- Substack Newsletter Section -->
+    <section class="newsletter-section" style="padding: 4rem 0; background: var(--bg-main); border-top: 1px solid var(--border-color); text-align: center;">
+        <div class="container">
+            <div class="glass-card" style="padding: 3rem 2rem; background: var(--card-grad-slate); border-radius: 24px; border: 1px solid var(--border-color); max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: var(--shadow-md);">
+                <span class="badge" style="margin-bottom: 1rem; background: rgba(42, 180, 184, 0.1); color: var(--teal); border: 1px solid rgba(42, 180, 184, 0.2);">Weekly Insights</span>
+                <h3 style="color: var(--navy); margin-bottom: 0.5rem; font-size: 1.5rem;">Join the TomoClub Newsletter</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem; max-width: 480px;">Insights on K-12 education, AI literacy, and future-ready skills.</p>
+                <div style="width: 100%; max-width: 480px; display: flex; justify-content: center; overflow: hidden; border-radius: 12px;">
+                    <iframe src="https://tomoclub.substack.com/embed" width="480" height="320" style="border: 1px solid var(--border-color); background: white; border-radius: 12px;" frameborder="0" scrolling="no"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--surface); padding: 5rem 0; border-top: 1px solid var(--border-color);">
+        <div class="container text-center">
+            <div class="logo" style="margin-bottom: 2rem; justify-content: center;">
+                <img src="../../assets/logo.webp" alt="TomoClub" width="156" height="24" style="height: 24px;">
+            </div>
+            <div style="display: flex; gap: 2rem; margin-bottom: 2rem; justify-content: center; align-items: center;">
+                <a href="https://x.com/TomoClub_edu" target="_blank" rel="noopener noreferrer" style="color: var(--text-muted); display: inline-flex; align-items: center; justify-content: center; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display: inline-block; vertical-align: middle;"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.134l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            </div>
+            <p style="color: var(--text-muted);">&copy; 2026 TomoClub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js"></script>
+    <script>
+        lucide.createIcons();
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-theme');
+        }
+    </script>
+</body>
+</html>
