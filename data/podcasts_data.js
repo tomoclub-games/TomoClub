@@ -1,4 +1,12 @@
 const podcastsData = {
+  "0eR4lkwqx9o": {
+    "title": "How Superintendent Dr. Christopher Nesmith Is Building Career-Ready Students Through Partnerships",
+    "speaker": "Christopher Nesmith",
+    "date": "December 22, 2026",
+    "duration": "50:39",
+    "thumbnail": "https://img.youtube.com/vi/0eR4lkwqx9o/maxresdefault.jpg",
+    "description": "<p>In this episode of the TomoClub Podcast, host Avinash sits down with Christopher Nesmith, Superintendent of Elma School District, to explore how meaningful employer partnerships can connect classroom learning with real-world experiences and prepare K–12 students for future success.</p>"
+  },
   "9JX63pKV0U4": {
     "title": "Leading a Remote Native American School: Culture, AI & Chronic Absenteeism | The Learning Shift #32",
     "speaker": "Marilou Areno",
